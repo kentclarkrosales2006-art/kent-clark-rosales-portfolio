@@ -1,0 +1,105 @@
+{
+  "personalInfo": {
+    "name": "Kent Clark Rosales",
+    "role": "BS Information Technology Student",
+    "tagline": "Learning, building, and solving problems through technology.",
+    "location": "Caraga State University – Main Campus",
+    "email": "kentclarkrosales2006@gmail.com",
+    "profileImage": "images/profile.jpg",
+    "about": "I am a Bachelor of Science in Information Technology student at Caraga State University – Main Campus. I am interested in programming, problem-solving, and learning how technology can be used to create useful solutions. I continue to build my skills through academic projects and hands-on practice.",
+    "interests": [
+      "Programming",
+      "Problem-solving",
+      "Web development",
+      "Database design"
+    ],
+    "goal": "To continue developing my technical skills and grow into an IT professional who can create practical and useful technology solutions."
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/kentclarkrosales2006-art",
+      "icon": "github"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/kentclark.peterosrosales/",
+      "icon": "facebook"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Web Development",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Programming & Databases",
+      "items": [
+        "C Programming",
+        "SQL",
+        "Problem-solving"
+      ]
+    },
+    {
+      "category": "Development Tools",
+      "items": [
+        "Visual Studio Code",
+        "GitHub",
+        "Code::Blocks"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University – Main Campus",
+      "program": "Bachelor of Science in Information Technology",
+      "dates": "2024–2025 to 2029–2030",
+      "description": "Undergraduate program focused on information technology, programming, and computing fundamentals."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Calculator",
+      "description": "A browser-based calculator project with common arithmetic operations, decimal input, clear functionality, keyboard support, and handling for invalid division.",
+      "image": "images/project1.svg",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/kentclarkrosales2006-art/Calculator",
+      "category": "Web Development"
+    },
+    {
+      "title": "Water Refilling Station Database",
+      "description": "A relational database project for a water refilling station. The SQL work includes tables for customers, contacts, employees, water products, orders, payments, vehicles, and delivery schedules, along with sample data and query exercises.",
+      "image": "images/project2.svg",
+      "technologies": [
+        "SQL",
+        "Relational Database Design"
+      ],
+      "link": "https://github.com/kentclarkrosales2006-art/Water-Refilling-Station",
+      "category": "Database"
+    },
+    {
+      "title": "Personal Portfolio Website",
+      "description": "A responsive, JSON-driven portfolio website that presents personal information, skills, education, and projects. JavaScript fetches portfolio data from a static JSON file and renders the content dynamically.",
+      "image": "images/project3.svg",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "Vanilla JavaScript",
+        "JSON"
+      ],
+      "link": "https://github.com/kentclarkrosales2006-art/kent-clark-rosales-portfolio",
+      "category": "Web Development"
+    }
+  ],
+  "footer": {
+    "copyright": "© 2026 Kent Clark Rosales. Built with HTML, CSS, JavaScript, and JSON."
+  }
+}
