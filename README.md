@@ -61,13 +61,3 @@ JSON modification demonstration
 GitHub repository and live site
 - Repository: https://github.com/kentclarkrosales2006-art/kent-clark-rosales-portfolio
 - Live site: Add the GitHub Pages URL after deployment.
-
-Deployment
-1. Create a public GitHub repository named `kent-clark-rosales-portfolio`.
-2. Upload the contents of this folder to the repository root (make sure `index.html` is at the root).
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/(root)`, then save.
-5. Wait for GitHub Pages to publish, then test the live URL on desktop and mobile.
-
-Notes
-Project descriptions are based on the project information and repositories supplied for this portfolio. Verify the live project links and review all content before final submission. Capture screenshots of the deployed desktop and mobile layouts for the assignment.
